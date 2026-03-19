@@ -8,12 +8,12 @@ type ls
 <img width="972" height="162" alt="image" src="https://github.com/user-attachments/assets/aa4645dc-fe2b-4c51-a726-a4eab2916a9a" />
 
 
-# Create a directory path u01/app/oracle/product
+# 2. Create a directory path u01/app/oracle/product
 
 <img width="987" height="70" alt="image" src="https://github.com/user-attachments/assets/c37535b5-9d62-43cd-87a1-c1828bdd0b63" />
 
 
-# Create a blank file file01 inside product directory.
+# 3. Create a blank file file01 inside product directory.
 
 ## First create product directory.
 Mkdir product
