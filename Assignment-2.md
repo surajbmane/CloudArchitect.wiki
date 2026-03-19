@@ -79,6 +79,7 @@ pwd
 # 10. List all the file & directory of your home location.
 
 ls
+
 ls -l
 
 <img width="961" height="550" alt="image" src="https://github.com/user-attachments/assets/22afd1d8-092e-4fca-8725-952435e32af6" />
