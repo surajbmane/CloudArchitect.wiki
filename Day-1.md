@@ -14,6 +14,7 @@ cal 2026
 
 
 
+
 If you want to show present current directory
 
 pwd
@@ -52,18 +53,22 @@ touch fl
 <img width="644" height="532" alt="image" src="https://github.com/user-attachments/assets/483111e3-c1bd-4b07-ace9-69b05df6647e" />
 
 
+
 if you want to see recent created file or directory list  on top
 
 ls -tl 
 
-you can see r1 is recently created directory
+you can see r1 is recently created directory showing in top in the list
 
 <img width="607" height="400" alt="image" src="https://github.com/user-attachments/assets/bc6753c3-688d-41cc-983e-7e6688f58d53" />
 
 
-if you want to see recent created file or directory list  on the botton
+
+if you want to see recent created file or directory list  on the bottom 
 
 ls -rtl
+
+you can see r1 is recently created directory showibg in bottom in the list
 
 <img width="659" height="515" alt="image" src="https://github.com/user-attachments/assets/145ef73e-c7e9-4349-a433-da1a0ee8f944" />
 
