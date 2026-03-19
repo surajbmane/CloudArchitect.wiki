@@ -40,3 +40,28 @@ chmod 765 flo2
 
 
 # 4. copy the file to project directory with a different name as flie.txt
+
+
+
+
+# 5. copy project directory into u01 directory
+
+cp -r project u01 
+
+<img width="973" height="242" alt="image" src="https://github.com/user-attachments/assets/6bbc3254-7d24-4a07-9cf1-a970514b027c" />
+
+
+# 6. Hide project directory
+
+mv project .project
+
+for checking hide file
+
+ls -a
+
+<img width="527" height="50" alt="image" src="https://github.com/user-attachments/assets/9610d0b8-70f6-4a94-8464-50edf0d31539" />
+
+
+
+<img width="1061" height="163" alt="image" src="https://github.com/user-attachments/assets/fbe4bc2c-3e6a-420d-9074-bc2edee475ea" />
+
