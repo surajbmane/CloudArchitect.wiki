@@ -55,13 +55,12 @@ cp -r project u01
 
 mv project .project
 
-for checking hide file
-
-ls -a
-
 <img width="527" height="50" alt="image" src="https://github.com/user-attachments/assets/9610d0b8-70f6-4a94-8464-50edf0d31539" />
 
 
+for checking hide file
+
+ls -a
 
 <img width="1061" height="163" alt="image" src="https://github.com/user-attachments/assets/fbe4bc2c-3e6a-420d-9074-bc2edee475ea" />
 
