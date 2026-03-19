@@ -94,6 +94,7 @@ mkdir college/faculty (subdirectory)
 OR
 
 You can create a path without creting college directory
+
 ex. mkdir -p college/faculty
 
 
