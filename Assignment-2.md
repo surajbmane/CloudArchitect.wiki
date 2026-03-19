@@ -1,6 +1,7 @@
 # Create a directory project inside your home directory
 
- type  mkdir project
+type  mkdir project
+
 To check directory creted or not
 type ls 
 
