@@ -45,5 +45,33 @@ ls -l
 <img width="614" height="632" alt="image" src="https://github.com/user-attachments/assets/3460d986-fd36-40c6-927f-d31bc9655172" />
 
 
+# Create a file 
+
+touch fl
+
+<img width="644" height="532" alt="image" src="https://github.com/user-attachments/assets/483111e3-c1bd-4b07-ace9-69b05df6647e" />
+
+
+if you want to see recent created file or directory list  on top
+
+ls -tl 
+
+you can see r1 is recently created directory
+
+<img width="607" height="400" alt="image" src="https://github.com/user-attachments/assets/bc6753c3-688d-41cc-983e-7e6688f58d53" />
+
+
+if you want to see recent created file or directory list  on the botton
+
+ls -rtl
+
+<img width="659" height="515" alt="image" src="https://github.com/user-attachments/assets/145ef73e-c7e9-4349-a433-da1a0ee8f944" />
+
+
+
+
+
+
+
 
 
