@@ -64,3 +64,39 @@ ls -a
 
 <img width="1061" height="163" alt="image" src="https://github.com/user-attachments/assets/fbe4bc2c-3e6a-420d-9074-bc2edee475ea" />
 
+
+# 7. Unhide project directory
+
+mv .project project
+
+<img width="623" height="552" alt="image" src="https://github.com/user-attachments/assets/36bd37a0-6762-4c32-ade2-5b031924fbc9" />
+
+# 8. rename project directory as project_new
+
+mv project project_new
+
+<img width="562" height="95" alt="image" src="https://github.com/user-attachments/assets/c5688110-7f2a-4dd0-8d65-f2210e34e9fa" />
+
+# 9. Remove project_new directory
+
+rmdir project_new
+
+<img width="612" height="46" alt="image" src="https://github.com/user-attachments/assets/8c3fc33c-1886-4cb0-88a8-8cdeafbf1bc2" />
+
+
+# 10. search linux word in the file fl02.txt
+
+grep linux fl02
+
+<img width="1418" height="192" alt="image" src="https://github.com/user-attachments/assets/0011c8ed-144f-45fe-a046-790d53482b4a" />
+
+
+# 11. Display all lines from file fl02.txt except the lines with word linux
+
+grep -v linux flo2
+
+<img width="1126" height="322" alt="image" src="https://github.com/user-attachments/assets/df7c7fec-a044-416c-87b7-3d63abef0aed" />
+
+
+<img width="1126" height="322" alt="image" src="https://github.com/user-attachments/assets/52143566-e8f6-4501-8582-38fc7d5689c1" />
+
