@@ -82,6 +82,7 @@ mkdir college/faculty
 
 If you want to create sub-directory ( faculty ) in college directory. First You must create college directory  
 ex. mkdir college (create college directory )
+
 mkdir college/faculty (subdirectory)
 
 <img width="768" height="37" alt="image" src="https://github.com/user-attachments/assets/5cf8fde4-cea0-4147-9f96-383946f9db98" />
