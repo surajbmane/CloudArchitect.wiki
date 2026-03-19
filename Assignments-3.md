@@ -18,7 +18,9 @@ type the text
 
 save the file  (press escape button and then :wq)
 
-show file cat flo2
+check the file
+
+cat flo2
 
 
 # 2. Find the No. of lines , No. of words and No. of character in the above file
