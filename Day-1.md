@@ -34,4 +34,16 @@ cd home/oracle
 <img width="476" height="302" alt="image" src="https://github.com/user-attachments/assets/066b2be3-30d4-4180-addb-fdc1d442cd7f" />
 
 
+# create a directory(folder)
+
+mkdir r1 (r1 is a directory name)
+
+to check wether directory created or not 
+
+ls -l
+
+<img width="614" height="632" alt="image" src="https://github.com/user-attachments/assets/3460d986-fd36-40c6-927f-d31bc9655172" />
+
+
+
 
