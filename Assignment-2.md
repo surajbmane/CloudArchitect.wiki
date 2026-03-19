@@ -37,3 +37,19 @@ date
 <img width="982" height="395" alt="image" src="https://github.com/user-attachments/assets/f9c9ed19-4540-4b71-b878-0fab0dc26bf1" />
 
 
+# 5. Display the calender of the year 2024
+Cal 2024
+
+<img width="826" height="815" alt="image" src="https://github.com/user-attachments/assets/9a6c8bc9-d2ea-4d80-9efe-144556b558de" />
+
+
+6.Redirect current month calender to a file <mycalender>
+
+cal 03 2026 > mycalender
+
+for checking cat mycalender
+
+<img width="711" height="270" alt="image" src="https://github.com/user-attachments/assets/d938bd0e-f69c-4d2b-b712-ff2ba4b4b1fa" />
+
+
+
