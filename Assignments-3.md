@@ -22,6 +22,8 @@ wc -c flo2
 
 # 2. change the permission of the above file as following owner rwx group user rw- and public r-x
 
+chmod 765 flo2
+
 <img width="875" height="318" alt="image" src="https://github.com/user-attachments/assets/42ffc72e-0887-42ea-9b48-04d4a2835968" />
 
 
