@@ -71,12 +71,32 @@ if you want to see recent created file or directory list  on the bottom
 
 ls -rtl
 
-you can see r1 is recently created directory showibg in bottom in the list
+you can see r1 is recently created directory showing  bottom in the list
 
 <img width="659" height="515" alt="image" src="https://github.com/user-attachments/assets/145ef73e-c7e9-4349-a433-da1a0ee8f944" />
 
 
+# Create sub-directory
 
+mkdir college/faculty
+
+If you want to create sub-directory ( faculty ) in college directory. First You must create college directory  
+ex. mkdir college (create college directory )
+mkdir college/faculty (subdirectory)
+
+<img width="768" height="37" alt="image" src="https://github.com/user-attachments/assets/5cf8fde4-cea0-4147-9f96-383946f9db98" />
+
+<img width="638" height="115" alt="image" src="https://github.com/user-attachments/assets/c989e590-76cb-448b-b8e5-32ad7eef2792" />
+
+
+
+OR
+
+You can create a path without creting college directory
+ex. mkdir -p college/faculty
+
+
+<img width="662" height="36" alt="image" src="https://github.com/user-attachments/assets/9db344b1-28e0-46ce-87ce-50777e1e20c8" />
 
 
 
