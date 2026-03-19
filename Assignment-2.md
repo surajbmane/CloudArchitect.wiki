@@ -58,3 +58,14 @@ for checking cat mycalender
 Hostname >> mycalender 
 
 <img width="941" height="526" alt="image" src="https://github.com/user-attachments/assets/8d483b23-fa11-4b92-a6e1-21366107dbaa" />
+
+
+# 8. Change your current location to u01/app/oracle/product
+
+cd u01/app/oracle/product
+
+for checking location
+pwd 
+
+<img width="950" height="107" alt="image" src="https://github.com/user-attachments/assets/44ef21f8-87b1-4631-9601-2d1f9ac8b43c" />
+
