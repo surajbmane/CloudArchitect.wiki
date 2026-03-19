@@ -65,7 +65,23 @@ Hostname >> mycalender
 cd u01/app/oracle/product
 
 for checking location
+
 pwd 
 
 <img width="950" height="107" alt="image" src="https://github.com/user-attachments/assets/44ef21f8-87b1-4631-9601-2d1f9ac8b43c" />
+
+# 9. Check your present working directory
+
+pwd
+
+<img width="878" height="222" alt="image" src="https://github.com/user-attachments/assets/ca35c689-ba6e-452e-bbe2-c20de3c43b8f" />
+
+# 10. List all the file & directory of your home location.
+
+ls
+ls -l
+
+<img width="961" height="550" alt="image" src="https://github.com/user-attachments/assets/22afd1d8-092e-4fca-8725-952435e32af6" />
+
+
 
