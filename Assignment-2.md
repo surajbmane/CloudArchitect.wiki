@@ -1,4 +1,4 @@
-# Create a directory project inside your home directory
+# 1. Create a directory project inside your home directory
 
 type  mkdir project
 
