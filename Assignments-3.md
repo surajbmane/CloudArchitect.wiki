@@ -13,7 +13,9 @@ Due to its flexibility and customization options, Linux is highly preferred by
 developers and IT professionals.
  
 Vi flo2
+
 type the text 
+
 save the file  (press escape button and then :wq)
 
 show file cat flo2
