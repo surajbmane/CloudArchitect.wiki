@@ -43,7 +43,7 @@ Cal 2024
 <img width="826" height="815" alt="image" src="https://github.com/user-attachments/assets/9a6c8bc9-d2ea-4d80-9efe-144556b558de" />
 
 
-6.Redirect current month calender to a file <mycalender>
+# 6.Redirect current month calender to a file <mycalender>
 
 cal 03 2026 > mycalender
 
@@ -53,3 +53,8 @@ for checking cat mycalender
 
 
 
+# 7. Keeping the previous content of mycalender file redirect hostname into the file
+
+Hostname >> mycalender 
+
+<img width="941" height="526" alt="image" src="https://github.com/user-attachments/assets/8d483b23-fa11-4b92-a6e1-21366107dbaa" />
