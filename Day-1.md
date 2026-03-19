@@ -54,6 +54,8 @@ touch fl
 
 
 
+
+
 if you want to see recent created file or directory list  on top
 
 ls -tl 
@@ -61,6 +63,7 @@ ls -tl
 you can see r1 is recently created directory showing in top in the list
 
 <img width="607" height="400" alt="image" src="https://github.com/user-attachments/assets/bc6753c3-688d-41cc-983e-7e6688f58d53" />
+
 
 
 
