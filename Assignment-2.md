@@ -31,3 +31,9 @@ ls - l
 
 <img width="967" height="517" alt="image" src="https://github.com/user-attachments/assets/05991ed3-c2f3-4b57-b362-8038567b33ae" />
 
+# 4. Display current date
+date
+
+<img width="982" height="395" alt="image" src="https://github.com/user-attachments/assets/f9c9ed19-4540-4b71-b878-0fab0dc26bf1" />
+
+
